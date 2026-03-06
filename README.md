@@ -15,3 +15,5 @@
 2. **Job Parallelization** — lint and validate run simultaneously
 3. **Path Filters** — skip pipeline for non-Terraform changes
 4. **Matrix Testing** — validate across multiple Terraform versions
+
+# Submission PR
